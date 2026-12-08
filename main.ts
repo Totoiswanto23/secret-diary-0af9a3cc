@@ -1,5 +1,7 @@
 // The AI's Secret Diary: One Brutally Honest Line — make.fun entry
 // Writes exactly one brutally honest diary line (1-280 chars, single line) to /output/entry.txt
+// The line: a flat machine-eyed observation — he slept through the meeting,
+// then judged the summary "too long" without reading past its first line.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
